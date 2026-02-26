@@ -1,0 +1,2192 @@
+{
+  "@context": "http://iiif.io/api/presentation/2/context.json",
+  "@id": "https://www.loc.gov/item/00271050331-ma/manifest.json",
+  "@type": "sc:Manifest",
+  "attribution": "Provided by the Library of Congress",
+  "description": "",
+  "label": "Monastery of Iviron 62. Four Gospels. 11th cent. 297 f.",
+  "logo": "https://loc.gov/static/images/logo-loc-new-branding.svg",
+  "metadata": [
+    {
+      "label": "APA Citation Style",
+      "value": "(1000) \u003Ccite\u003EMonastery of Iviron 62. Four Gospels. 11th cent. 297 f\u003C/cite\u003E. - 1099. [Manuscript/Mixed Material] Retrieved from the Library of Congress, https://www.loc.gov/item/00271050331-ma/."
+    },
+    {
+      "label": "MLA Citation Style",
+      "value": "\u003Ccite\u003EMonastery of Iviron 62. Four Gospels. 11th cent. 297 f\u003C/cite\u003E. - 1099, 1000. Manuscript/Mixed Material. Retrieved from the Library of Congress, &lt;www.loc.gov/item/00271050331-ma/&gt;."
+    },
+    {
+      "label": "Chicago Citation Style",
+      "value": "\u003Ccite\u003EMonastery of Iviron 62. Four Gospels. 11th cent. 297 f\u003C/cite\u003E. - 1099, 1000. Manuscript/Mixed Material. https://www.loc.gov/item/00271050331-ma/."
+    },
+    {
+      "label": "Contributors",
+      "value": ""
+    },
+    {
+      "label": "Created Published",
+      "value": [
+        "1000 - 1099"
+      ]
+    },
+    {
+      "label": "Original Format",
+      "value": [
+        "manuscript/mixed material"
+      ]
+    },
+    {
+      "label": "Subjects",
+      "value": [
+        "manuscripts",
+        "manuscripts, georgian"
+      ]
+    },
+    {
+      "label": "Online Format",
+      "value": [
+        "image"
+      ]
+    },
+    {
+      "label": "Item Url",
+      "value": "https://www.loc.gov/item/00271050331-ma/"
+    }
+  ],
+  "navDate": "1000-01-01T00:00:00Z",
+  "seeAlso": [],
+  "sequences": [
+    {
+      "@type": "sc:Sequence",
+      "canvases": [
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100",
+          "@type": "sc:Canvas",
+          "height": 3864,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-100/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3864,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5804
+              }
+            }
+          ],
+          "label": "Page 100",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=100"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=100",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0100/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 241,
+            "width": 362
+          },
+          "width": 5804
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101",
+          "@type": "sc:Canvas",
+          "height": 3837,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-101/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3837,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5824
+              }
+            }
+          ],
+          "label": "Page 101",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=101"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=101",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0101/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 364
+          },
+          "width": 5824
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102",
+          "@type": "sc:Canvas",
+          "height": 3876,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-102/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3876,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5823
+              }
+            }
+          ],
+          "label": "Page 102",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=102"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=102",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0102/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 242,
+            "width": 363
+          },
+          "width": 5823
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103",
+          "@type": "sc:Canvas",
+          "height": 3790,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-103/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3790,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5780
+              }
+            }
+          ],
+          "label": "Page 103",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=103"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=103",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0103/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 236,
+            "width": 361
+          },
+          "width": 5780
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104",
+          "@type": "sc:Canvas",
+          "height": 3876,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-104/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3876,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5823
+              }
+            }
+          ],
+          "label": "Page 104",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=104"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=104",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0104/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 242,
+            "width": 363
+          },
+          "width": 5823
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105",
+          "@type": "sc:Canvas",
+          "height": 3860,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-105/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3860,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5790
+              }
+            }
+          ],
+          "label": "Page 105",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=105"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=105",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0105/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 241,
+            "width": 361
+          },
+          "width": 5790
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106",
+          "@type": "sc:Canvas",
+          "height": 3806,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-106/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3806,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5811
+              }
+            }
+          ],
+          "label": "Page 106",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=106"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=106",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0106/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 363
+          },
+          "width": 5811
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107",
+          "@type": "sc:Canvas",
+          "height": 3869,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-107/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3869,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5838
+              }
+            }
+          ],
+          "label": "Page 107",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=107"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=107",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0107/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 241,
+            "width": 364
+          },
+          "width": 5838
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108",
+          "@type": "sc:Canvas",
+          "height": 3842,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-108/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3842,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5825
+              }
+            }
+          ],
+          "label": "Page 108",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=108"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=108",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0108/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 364
+          },
+          "width": 5825
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109",
+          "@type": "sc:Canvas",
+          "height": 3838,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-109/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3838,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5822
+              }
+            }
+          ],
+          "label": "Page 109",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=109"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=109",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0109/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 363
+          },
+          "width": 5822
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110",
+          "@type": "sc:Canvas",
+          "height": 3842,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-110/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3842,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5826
+              }
+            }
+          ],
+          "label": "Page 110",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=110"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=110",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0110/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 364
+          },
+          "width": 5826
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111",
+          "@type": "sc:Canvas",
+          "height": 3853,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-111/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3853,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5765
+              }
+            }
+          ],
+          "label": "Page 111",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=111"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=111",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0111/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 360
+          },
+          "width": 5765
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112",
+          "@type": "sc:Canvas",
+          "height": 3897,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-112/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3897,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5759
+              }
+            }
+          ],
+          "label": "Page 112",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=112"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=112",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0112/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 243,
+            "width": 359
+          },
+          "width": 5759
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113",
+          "@type": "sc:Canvas",
+          "height": 3844,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-113/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3844,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5749
+              }
+            }
+          ],
+          "label": "Page 113",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=113"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=113",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0113/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 359
+          },
+          "width": 5749
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114",
+          "@type": "sc:Canvas",
+          "height": 3886,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-114/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3886,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5742
+              }
+            }
+          ],
+          "label": "Page 114",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=114"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=114",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0114/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 242,
+            "width": 358
+          },
+          "width": 5742
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115",
+          "@type": "sc:Canvas",
+          "height": 3829,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-115/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3829,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5753
+              }
+            }
+          ],
+          "label": "Page 115",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=115"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=115",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0115/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 359
+          },
+          "width": 5753
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116",
+          "@type": "sc:Canvas",
+          "height": 3874,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-116/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3874,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5724
+              }
+            }
+          ],
+          "label": "Page 116",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=116"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=116",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0116/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 242,
+            "width": 357
+          },
+          "width": 5724
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117",
+          "@type": "sc:Canvas",
+          "height": 3829,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-117/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3829,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5753
+              }
+            }
+          ],
+          "label": "Page 117",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=117"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=117",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0117/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 359
+          },
+          "width": 5753
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118",
+          "@type": "sc:Canvas",
+          "height": 3813,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-118/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3813,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5738
+              }
+            }
+          ],
+          "label": "Page 118",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=118"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=118",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0118/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 358
+          },
+          "width": 5738
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119",
+          "@type": "sc:Canvas",
+          "height": 3803,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-119/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3803,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5777
+              }
+            }
+          ],
+          "label": "Page 119",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=119"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=119",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0119/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 361
+          },
+          "width": 5777
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120",
+          "@type": "sc:Canvas",
+          "height": 3824,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-120/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3824,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5757
+              }
+            }
+          ],
+          "label": "Page 120",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=120"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=120",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0120/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 359
+          },
+          "width": 5757
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121",
+          "@type": "sc:Canvas",
+          "height": 3792,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-121/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3792,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5759
+              }
+            }
+          ],
+          "label": "Page 121",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=121"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=121",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0121/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 359
+          },
+          "width": 5759
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122",
+          "@type": "sc:Canvas",
+          "height": 3814,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-122/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3814,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5739
+              }
+            }
+          ],
+          "label": "Page 122",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=122"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=122",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0122/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 358
+          },
+          "width": 5739
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123",
+          "@type": "sc:Canvas",
+          "height": 3779,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-123/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3779,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5741
+              }
+            }
+          ],
+          "label": "Page 123",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=123"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=123",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0123/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 236,
+            "width": 358
+          },
+          "width": 5741
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124",
+          "@type": "sc:Canvas",
+          "height": 3813,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-124/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3813,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5738
+              }
+            }
+          ],
+          "label": "Page 124",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=124"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=124",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0124/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 358
+          },
+          "width": 5738
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125",
+          "@type": "sc:Canvas",
+          "height": 3803,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-125/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3803,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5777
+              }
+            }
+          ],
+          "label": "Page 125",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=125"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=125",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0125/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 361
+          },
+          "width": 5777
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126",
+          "@type": "sc:Canvas",
+          "height": 3824,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-126/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3824,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5757
+              }
+            }
+          ],
+          "label": "Page 126",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=126"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=126",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0126/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 359
+          },
+          "width": 5757
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127",
+          "@type": "sc:Canvas",
+          "height": 3791,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-127/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3791,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5758
+              }
+            }
+          ],
+          "label": "Page 127",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=127"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=127",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0127/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 236,
+            "width": 359
+          },
+          "width": 5758
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128",
+          "@type": "sc:Canvas",
+          "height": 3797,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-128/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3797,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5771
+              }
+            }
+          ],
+          "label": "Page 128",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=128"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=128",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0128/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 360
+          },
+          "width": 5771
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129",
+          "@type": "sc:Canvas",
+          "height": 3813,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-129/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3813,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5793
+              }
+            }
+          ],
+          "label": "Page 129",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=129"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=129",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0129/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 362
+          },
+          "width": 5793
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130",
+          "@type": "sc:Canvas",
+          "height": 3798,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-130/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3798,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5771
+              }
+            }
+          ],
+          "label": "Page 130",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=130"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=130",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0130/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 237,
+            "width": 360
+          },
+          "width": 5771
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131",
+          "@type": "sc:Canvas",
+          "height": 3825,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-131/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3825,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5812
+              }
+            }
+          ],
+          "label": "Page 131",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=131"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=131",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0131/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 363
+          },
+          "width": 5812
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132",
+          "@type": "sc:Canvas",
+          "height": 3821,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-132/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3821,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5809
+              }
+            }
+          ],
+          "label": "Page 132",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=132"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=132",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0132/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 363
+          },
+          "width": 5809
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133",
+          "@type": "sc:Canvas",
+          "height": 3837,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-133/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3837,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5830
+              }
+            }
+          ],
+          "label": "Page 133",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=133"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=133",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0133/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 364
+          },
+          "width": 5830
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134",
+          "@type": "sc:Canvas",
+          "height": 3821,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-134/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3821,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5809
+              }
+            }
+          ],
+          "label": "Page 134",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=134"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=134",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0134/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 363
+          },
+          "width": 5809
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135",
+          "@type": "sc:Canvas",
+          "height": 3849,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-135/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3849,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5848
+              }
+            }
+          ],
+          "label": "Page 135",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=135"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=135",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0135/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 365
+          },
+          "width": 5848
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136",
+          "@type": "sc:Canvas",
+          "height": 3815,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-136/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3815,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5813
+              }
+            }
+          ],
+          "label": "Page 136",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=136"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=136",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0136/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 363
+          },
+          "width": 5813
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137",
+          "@type": "sc:Canvas",
+          "height": 3825,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-137/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3825,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5811
+              }
+            }
+          ],
+          "label": "Page 137",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=137"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=137",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0137/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 363
+          },
+          "width": 5811
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138",
+          "@type": "sc:Canvas",
+          "height": 3851,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-138/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3851,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5868
+              }
+            }
+          ],
+          "label": "Page 138",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=138"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=138",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0138/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 366
+          },
+          "width": 5868
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139",
+          "@type": "sc:Canvas",
+          "height": 3849,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-139/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3849,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5848
+              }
+            }
+          ],
+          "label": "Page 139",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=139"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=139",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0139/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 240,
+            "width": 365
+          },
+          "width": 5848
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140",
+          "@type": "sc:Canvas",
+          "height": 3827,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-140/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3827,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5831
+              }
+            }
+          ],
+          "label": "Page 140",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=140"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=140",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0140/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 239,
+            "width": 364
+          },
+          "width": 5831
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141",
+          "@type": "sc:Canvas",
+          "height": 3814,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-141/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3814,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5836
+              }
+            }
+          ],
+          "label": "Page 141",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=141"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=141",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0141/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 364
+          },
+          "width": 5836
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142",
+          "@type": "sc:Canvas",
+          "height": 3863,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-142/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3863,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5886
+              }
+            }
+          ],
+          "label": "Page 142",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=142"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=142",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0142/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 241,
+            "width": 367
+          },
+          "width": 5886
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143",
+          "@type": "sc:Canvas",
+          "height": 3822,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-143/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3822,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5867
+              }
+            }
+          ],
+          "label": "Page 143",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=143"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=143",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0143/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 366
+          },
+          "width": 5867
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144",
+          "@type": "sc:Canvas",
+          "height": 3815,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-144/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3815,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5886
+              }
+            }
+          ],
+          "label": "Page 144",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=144"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=144",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0144/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 367
+          },
+          "width": 5886
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145",
+          "@type": "sc:Canvas",
+          "height": 3810,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-145/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3810,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5880
+              }
+            }
+          ],
+          "label": "Page 145",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=145"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=145",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0145/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 367
+          },
+          "width": 5880
+        },
+        {
+          "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146",
+          "@type": "sc:Canvas",
+          "height": 3816,
+          "images": [
+            {
+              "@id": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/seq-146/",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146",
+              "resource": {
+                "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146/full/pct:100/0/default.jpg",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 3816,
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "width": 5886
+              }
+            }
+          ],
+          "label": "Page 146",
+          "metadata": [
+            {
+              "label": "Library of Congress Resource URL",
+              "value": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=146"
+            }
+          ],
+          "related": "https://www.loc.gov/resource/amedmonastery.00271050331-ma/?sp=146",
+          "service": {
+            "@context": "http://iiif.io/api/image/2/context.json",
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146",
+            "profile": "http://iiif.io/api/image/2/level2.json"
+          },
+          "thumbnail": {
+            "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0146/full/pct:6.25/0/default.jpg",
+            "format": "image/jpeg",
+            "height": 238,
+            "width": 367
+          },
+          "width": 5886
+        }
+      ],
+      "label": "Order of the views"
+    }
+  ],
+  "thumbnail": {
+    "@id": "https://tile.loc.gov/image-services/iiif/service:amed:amedmonastery:00271050331-ma:0005/full/pct:6.25/0/default.jpg",
+    "service": {
+      "@context": "http://iiif.io/api/image/2/context.json",
+      "@id": "http://www.loc.gov/item/00271050331-ma/",
+      "profile": "http://iiif.io/api/image/2/level1.json"
+    }
+  },
+  "viewingDirection": "left-to-right",
+  "viewingHint": "paged"
+}
+
